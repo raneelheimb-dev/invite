@@ -235,7 +235,7 @@ function stopGame() {
 function win() {
   clearInterval(spawner); burst(innerWidth / 2, innerHeight / 3, 200);
   const t = document.createElement('div'); t.className = 'toast';
-  t.innerHTML = '🏆 21 popped!<br><span style="font-weight:500;font-size:16px">You win: one (1) extra slice of cake. Claim it at the party. 🍰</span><br><br>';
+  t.innerHTML = '🏆 21 popped!<br><span style="font-weight:500;font-size:16px">You win: lots of lumpia. Claim it at the party. 🍰</span><br><br>';
   const b = document.createElement('button'); b.className = 'btn primary'; b.textContent = 'Back';
   b.onclick = stopGame; t.appendChild(b); game.appendChild(t);
 }
